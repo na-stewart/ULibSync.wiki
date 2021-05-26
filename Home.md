@@ -20,7 +20,7 @@ This wiki will go in depth about how to utilize and develop with ULibSync.
 
 All ULibSync's functions are kept in the table "ULibSync" to prevent conflicts.
 
-On Linux? Use Gmad Easy Extractor and Creator For Linux to make working with addons easier: https://github.com/sunset-developer/gmad-linux
+On Linux? Use `Gmad Easy Extractor and Creator For Linux` to make working with addons easier: https://github.com/sunset-developer/gmad-linux
 
 
 
