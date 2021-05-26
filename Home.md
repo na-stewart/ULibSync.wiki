@@ -14,8 +14,6 @@
 
 ## Home
 
-ULibSync is a Garry's Mod addon that effectively syncs bans, users, and groups in real time.
-
 This wiki will go in depth about how to utilize and develop with ULibSync.
 
 All ULibSync's functions are kept in the table "ULibSync" to prevent conflicts.
